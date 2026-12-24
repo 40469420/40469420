@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://adderall.pro"><img src="assets/banner.svg" width="100%" alt="Machixo — adderall.pro"></a>
+  <a href="https://adderall.pro"><img src="assets/banner.gif" width="100%" alt="Machixo — adderall.pro"></a>
 
 <a href="https://adderall.pro"><img alt="Website" src="https://img.shields.io/badge/Website-17171a?style=for-the-badge&logo=googlechrome&logoColor=c9c9cf"></a>
 <a href="https://x.com/Machixo"><img alt="X Main" src="https://img.shields.io/badge/X%20Main-17171a?style=for-the-badge&logo=x&logoColor=c9c9cf"></a>
